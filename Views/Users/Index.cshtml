@@ -1,0 +1,27 @@
+@model IEnumerable<Hidden.Models.User>
+
+<table class="table table-hover">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>NOMBRE</th>
+        <th>CORREO</th>
+        <th>ACCIONES</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var user in Model)
+    {
+        <tr>
+            <td>@user.Id</td>
+            <td>@user.Name</td>
+            <td>@user.Email</td>
+            <td>
+                <a href="" class="btn btn-sm btn-info">Detalles</a>
+                <a href="" class="btn btn-sm btn-warning">Editar</a>
+                <a href="" class="btn btn-sm btn-danger">Eliminar</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
